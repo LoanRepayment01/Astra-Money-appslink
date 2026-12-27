@@ -1,0 +1,1 @@
+# Astra-Money-appslink
